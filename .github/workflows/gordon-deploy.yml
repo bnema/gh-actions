@@ -79,7 +79,7 @@ jobs:
 
       - name: Deploy to Gordon
         id: deploy
-        uses: bnema/gordon/.github/actions/deploy@113e83be3db596eddc5b3c2f96c4c3f37eb1a3cd # v2.31.0-dev23-13
+        uses: bnema/gordon/.github/actions/deploy@c6239275cb8c4a695d83e13f3def910ec938a10a # v2.31.0-dev23-13
         with:
           registry: ${{ secrets.GORDON_REGISTRY }}
           username: ${{ secrets.GORDON_USERNAME }}
